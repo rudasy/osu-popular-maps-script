@@ -1,2 +1,2 @@
 # osu-popular-maps-script
-Tampermonkey script to show the actual most popular maps
+Vibe coded tampermonkey script to display the most popular maps using the daily playcount stat from the old site instead of the current favourites metric
